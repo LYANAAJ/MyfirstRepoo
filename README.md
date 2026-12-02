@@ -13,3 +13,4 @@ This is my first repository for the Git and GitHub lab.
 - Open the project in VS Code
 - Edit and update README.md
 Explore Git status and commit changes (Lab 8)
+Practice git log, push, and pull (Lab 9)
